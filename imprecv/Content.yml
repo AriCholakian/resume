@@ -25,23 +25,22 @@ work:
         startDate: 2026-05-01
         endDate: 2026-12-20
         highlights:
-          - Owned all hardware design and verification on a fast-moving 4-person startup team, in mechanical, electrical, thermal and optics subsystems
-          - Built and characterized custom laser technologies like pulsed *Nd:YAG* and visible *dye lasers* to successfully demonstrate core technology
+          - Owned all hardware design and verification on a fast-moving *4-person startup team*, in mechanical, electrical, thermal and optics subsystems
+          - Built and characterized custom laser systems like pulsed *Nd:YAG* and visible *dye lasers* to successfully demonstrate cUAS core technology
           - Designed *200+ SOLIDWORKS parts* for 3 integrated *TRL5* prototypes, rapidly built with 3D-printing and CNC machining to *MIL-STD-810*
           - Built a custom 100mm telephoto camera system with COTS Thorlabs components and *sub-micron* accurate focus translation and controls
-          - Laid out (in *KiCAD*) and assembled 3 custom PCBs for *HV laser power*, Arm Cortex-M33 MCUs and NVIDIA Jetson integration
-          - Implemented *SAPIENT* and *TAK CoT* protocols, integrating the product into military and governement clients' C2 systems
+          - Using *KiCad*, built and assembled 3 custom PCBs, an *HV laser power* board, Arm Cortex-M33 MCUs for gimbal control and ESP32 focus controller
+          - Implemented *SAPIENT* and *TAK CoT* protocols, integrating the product into military and government clients' C2 systems
 
   - organization: UBC Orbit - Satellite Design Team
     url: 
-    location: 
+    location: Vancouver, BC
     positions:
       - position: Captain and Lead Systems Engineer
         startDate: 2025-09-01
-        endDate: Present
+        endDate: 2026-05-01
         highlights:
-          - Directed the system architecture, design, integration, and verification of the *ALEASAT* project, a student-led disaster recovery CubeSat mission at UBC with the European Space Agency (ESA) and other international partners
-          - Led a *team of 70* undergraduate and graduate engineering students to design and meet mission objectives
+          - Led a team of *70 students* directing system architecture, integration and verification of ALEASAT, an ESA-supported disaster recovery CubeSat
           - Designed budgets and enabled the integration of the satellite's power, on-board software, and communications subsystems
           - Supported *Flatsat, vibration, thermal and EMC* testing campaigns to verify functionality
           - Executed the design and installation of local CubeSat testing facilities, accelerating the West Coast and Canadian space industry
@@ -50,8 +49,7 @@ work:
         endDate: 2025-05-01
         highlights:
           - Designed the Antenna Deployer Module timer PCB in *Altium*, followed by fabrication and *SMT reflow* assembly
-          - Designed a *space-qualified* burn-wire deployer mechanism and carried out environmental testing in ESA CubeSat facilities, adhering to *ECSS* guidelines and *DFMA* practices to save thousands in manufacturing and qualification costs
-          - Simulated antenna properties and radiation patterns in *Ansys Electromagnetic Suite* to optimize for LEO omnidirectionality
+          - Designed a *space-qualified* burn-wire deployer to *ECSS* and *DFMA* practices, verified through environmental testing at ESA CubeSat facilities
 
   - organization: AME Consulting Group
     url: https://amegroup.ca
@@ -63,7 +61,6 @@ work:
         highlights:
           - Prepared and issued *30 mechanical drawing* sets in AutoCAD and Revit 3D and generated *\$150,000 of revenue*
           - Designed HVAC/plumbing systems for data centers, biotech labs, multi-unit residential projects, and District Energy connections
-          - Cut costs for clients through detail-oriented, thorough and creative problem-solving, going beyond minimum guidelines 
           - Configured and performed flow, energy, and stress simulations in *AutoCAD MEP*, *CAEPIPE*, and internal tools
           
 
@@ -83,8 +80,8 @@ education:
       - Machine Learning
       - Quantum Mechanics
       
-    highlights:
-      - "*Activities*: 40-hour Machining Certification, Engineering Physics Student Council, Clubroom Manager"
+    # highlights:
+    #   - "*Activities*: 40-hour Machining Certification, Engineering Physics Student Council, Clubroom Manager"
 
 affiliations:
 
@@ -110,10 +107,16 @@ projects:
     startDate: 2025-08-01
     endDate:
     highlights:
-      - Designed a robust, autonomous robot in a demanding 6-week competition where we secured 1st place
-      - Rapidly prototyped and manufactured a modular all-metal chassis and *3 DOF robot arm*
-      - Used a manual mill, lathe and 3D printers to manufacture fully custom parts designed in *OnShape*
-      - Designed custom LIDAR object-detection and incorporated dead-reckoning into feedback loop to significantly improve skid-steering 
+      - Won *1st place* in a 6-week autonomous robot competition, designing and machining a modular all-metal chassis and *3 DOF arm* in *OnShape*
+      - Developed custom *LIDAR* object detection and added dead-reckoning to the feedback loop, significantly improving skid-steer control
+
+  - name: Chromatic Confocal Microscope
+    url:
+    affiliation: ENPH 459 2-year Capstone Project
+    startDate: 2026-06-01
+    endDate:
+    highlights:
+    - Development underway of a price competitive non-contact micron-accurace optical distance measurement device in 4-person team
 
 skills:
   - category: Mechanical
@@ -124,20 +127,25 @@ skills:
       - Machining (lathe, mill, waterjet, lasercutter)
   - category: Electrical
     skills:
-      - Circuit design (Altium)
+      - Altium
+      - KiCad
       - Ansys HFSS
-      - Through hole and SMT soldering
+      - TH and SMT soldering
       - Amateur Radio Operator
       - VNA
+      - HV pulse power
+      - Embedded (ESP32, STM32, Jetson)
   - category: Software
     skills:
       - Python
       - Java/C#
-      - git
+      - git/Github
       - MATLAB
       - Excel
-      - Typst
-      - VSCode
+      - Linux
+      - Networking (self-hosted media, password, game server)
+      - ML/RL
+      - CV (ucf & stereo)
 languages:
   # - language: English
   #   fluency: Native speaker
